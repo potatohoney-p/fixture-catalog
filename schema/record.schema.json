@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fixture record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "phase",
+    "metric",
+    "value",
+    "sample_size",
+    "digest",
+    "window"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^rec-[0-9]{6}$"
+    },
+    "phase": {
+      "enum": [
+        "ingest",
+        "normalize",
+        "index",
+        "retrieve",
+        "rerank",
+        "evaluate",
+        "archive"
+      ]
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 3
+    },
+    "value": {
+      "type": "number"
+    },
+    "sample_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32,64}$"
+    },
+    "window": {
+      "type": "object",
+      "required": [
+        "start",
+        "span_hours"
+      ],
+      "properties": {
+        "start": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "span_hours": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}
