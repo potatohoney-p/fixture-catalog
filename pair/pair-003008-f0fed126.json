@@ -1,0 +1,13 @@
+{
+  "record_id": "pair-003008",
+  "phase": "evaluate",
+  "metric": "recall",
+  "value": 66.217,
+  "sample_size": 671,
+  "digest": "d7fef83614bf5a1419994bb9a5b81a7d",
+  "window": {
+    "start": "2026-07-28",
+    "span_hours": 24
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
