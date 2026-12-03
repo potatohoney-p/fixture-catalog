@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000420",
+  "phase": "archive",
+  "metric": "latency",
+  "value": 60.0851,
+  "sample_size": 3379,
+  "digest": "a709a02c8cbdd8fff9b93c2b16d62048",
+  "window": {
+    "start": "2026-02-26",
+    "span_hours": 6
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
