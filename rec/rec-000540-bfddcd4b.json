@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000540",
+  "phase": "retrieve",
+  "metric": "drift",
+  "value": 20.3833,
+  "sample_size": 3737,
+  "digest": "0dd19855939efa4b8b8bbfd182c24b5a",
+  "window": {
+    "start": "2026-02-03",
+    "span_hours": 12
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
