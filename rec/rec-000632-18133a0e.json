@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000632",
+  "phase": "evaluate",
+  "metric": "cardinality",
+  "value": 1.4038,
+  "sample_size": 777,
+  "digest": "9bf911ea0519f9d6cd800fa6b1ba1f85",
+  "window": {
+    "start": "2026-05-04",
+    "span_hours": 168
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
