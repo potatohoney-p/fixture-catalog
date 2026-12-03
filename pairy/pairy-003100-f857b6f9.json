@@ -1,0 +1,13 @@
+{
+  "record_id": "pairy-003100",
+  "phase": "normalize",
+  "metric": "coverage",
+  "value": 20.5028,
+  "sample_size": 1449,
+  "digest": "32b5f2842c3480caba261293261bb2b2",
+  "window": {
+    "start": "2026-09-01",
+    "span_hours": 72
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
